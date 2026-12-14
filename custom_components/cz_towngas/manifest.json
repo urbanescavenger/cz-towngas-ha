@@ -1,0 +1,12 @@
+{
+  "domain": "cz_towngas",
+  "name": "常州港华燃气",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://weixin.96077.com/",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "loggers": ["custom_components.cz_towngas"],
+  "requirements": ["certifi"],
+  "version": "0.1.0"
+}

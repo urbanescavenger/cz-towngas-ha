@@ -1,0 +1,81 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Changzhou Towngas account",
+        "description": "1) Send the link below to WeChat File Transfer and open it inside WeChat:\n{oauth_url}\n2) The page may be blank or 404; tap \"...\" and choose Copy Link.\n3) Paste the full copied URL below.\n\nAuthorization is only needed once; HA asks again when the session expires.",
+        "data": {
+          "code": "Redirect URL or code"
+        }
+      },
+      "account": {
+        "title": "Select account",
+        "data": {
+          "custid": "Account number"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthorize Changzhou Towngas",
+        "description": "The session expired. Open the link below in WeChat again, copy the redirected URL and paste it here:\n{oauth_url}",
+        "data": {
+          "code": "Redirect URL or code"
+        }
+      }
+    },
+    "error": {
+      "invalid_code": "No code found; paste the full redirect URL",
+      "invalid_auth": "The code is invalid or expired (about 5 minutes); get a new one",
+      "cannot_connect": "Cannot reach the Changzhou Towngas API",
+      "no_accounts": "This WeChat account has no gas account bound",
+      "unknown": "Unexpected error; check the log"
+    },
+    "abort": {
+      "already_configured": "This account is already configured",
+      "reauth_successful": "Reauthorization successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "scan_interval_hours": "Update interval (hours)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "meter_reading": {
+        "name": "Gas meter reading"
+      },
+      "period_volume": {
+        "name": "Current period usage"
+      },
+      "period_amount": {
+        "name": "Current period bill"
+      },
+      "balance": {
+        "name": "Account balance"
+      },
+      "arrears": {
+        "name": "Arrears"
+      },
+      "today_usage": {
+        "name": "Today usage"
+      },
+      "yesterday_usage": {
+        "name": "Yesterday usage"
+      },
+      "month_usage": {
+        "name": "Month usage"
+      },
+      "year_usage": {
+        "name": "Year-to-date usage"
+      },
+      "step": {
+        "name": "Current tier"
+      }
+    }
+  }
+}

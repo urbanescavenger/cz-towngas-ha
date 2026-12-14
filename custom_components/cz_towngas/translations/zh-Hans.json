@@ -1,0 +1,81 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "添加常州港华燃气账户",
+        "description": "1) 把下面的链接发到微信「文件传输助手」，在微信里点开：\n{oauth_url}\n2) 跳转后页面可能是空白或 404，点右上角「…」→「复制链接」\n3) 把复制到的整条链接粘贴到下面。\n\n只需授权一次；登录态过期时 HA 会提示重新授权。",
+        "data": {
+          "code": "授权链接或 code"
+        }
+      },
+      "account": {
+        "title": "选择户号",
+        "data": {
+          "custid": "户号"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新授权常州港华燃气",
+        "description": "登录态已过期。请再次在微信中打开下面的链接，复制跳转后的链接并粘贴：\n{oauth_url}",
+        "data": {
+          "code": "授权链接或 code"
+        }
+      }
+    },
+    "error": {
+      "invalid_code": "没有识别到 code，请粘贴完整链接",
+      "invalid_auth": "code 无效或已过期（约 5 分钟），请重新获取",
+      "cannot_connect": "连接常州港华接口失败，请稍后重试",
+      "no_accounts": "该微信没有绑定任何燃气户号",
+      "unknown": "未知错误，请查看日志"
+    },
+    "abort": {
+      "already_configured": "该户号已经添加过了",
+      "reauth_successful": "重新授权成功"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "选项",
+        "data": {
+          "scan_interval_hours": "刷新间隔（小时）"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "meter_reading": {
+        "name": "燃气表读数"
+      },
+      "period_volume": {
+        "name": "本期用气量"
+      },
+      "period_amount": {
+        "name": "本期气费"
+      },
+      "balance": {
+        "name": "账户余额"
+      },
+      "arrears": {
+        "name": "欠费金额"
+      },
+      "today_usage": {
+        "name": "今日用气量"
+      },
+      "yesterday_usage": {
+        "name": "昨日用气量"
+      },
+      "month_usage": {
+        "name": "本月用气量"
+      },
+      "year_usage": {
+        "name": "年度累计用气量"
+      },
+      "step": {
+        "name": "当前阶梯"
+      }
+    }
+  }
+}
